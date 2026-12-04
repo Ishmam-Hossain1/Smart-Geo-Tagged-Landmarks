@@ -2,8 +2,8 @@
                      AI USAGE DECLARATION
 ============================================================
 
-Name: 
-Student ID: 
+Name: Ishmam Hossain
+Student ID: 22201445
 Assignment: CSE 489 - Smart Geo-Tagged Landmarks
 Date: 04 December 2026
 
