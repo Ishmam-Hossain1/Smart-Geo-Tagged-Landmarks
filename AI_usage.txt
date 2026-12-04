@@ -1,0 +1,93 @@
+============================================================
+                     AI USAGE DECLARATION
+============================================================
+
+Name: 
+Student ID: 
+Assignment: CSE 489 - Smart Geo-Tagged Landmarks
+Date: 04 December 2026
+
+------------------------------------------------------------
+1. AI TOOLS USED
+------------------------------------------------------------
+
+ ChatGPT
+
+------------------------------------------------------------
+2. PURPOSE OF AI USE
+------------------------------------------------------------
+
+Learning/understanding concepts
+Debugging my code
+Generating code snippets
+Writing text content
+Design/styling ideas
+Other: Project planning and GitHub setup
+
+------------------------------------------------------------
+3. DESCRIPTION OF AI USE
+------------------------------------------------------------
+
+I used ChatGPT to understand the assignment requirements and divide the project into different development phases. It helped me understand Android development concepts, API integration, Room Database, WorkManager and offline synchronization.
+
+I used AI to generate Kotlin and XML code, including complete implementations of several project files. AI also helped me understand the functionality of different code sections and suggested modifications according to the project requirements.
+
+During development, I tested the application and shared errors, screenshots and Logcat outputs with ChatGPT to identify problems and receive possible solutions. Significant debugging assistance was provided for API connectivity, image uploads, map rendering, visit processing and WorkManager scheduling.
+
+AI was also used to prepare the README documentation, configure the .gitignore file and provide instructions for uploading the project to GitHub.
+
+------------------------------------------------------------
+4. AI-ASSISTED SECTIONS
+------------------------------------------------------------
+
+File: build.gradle.kts
+Section: Dependency configuration and API key setup.
+
+File: AndroidManifest.xml
+Section: Application permissions.
+
+File: ApiModels.kt, ApiService.kt, RetrofitClient.kt
+Section: API integration and network communication.
+
+File: Entities.kt, AppDao.kt, AppDatabase.kt
+Section: Room Database implementation and local data storage.
+
+File: LandmarkRepository.kt, VisitRepository.kt
+Section: API requests, local caching and visit queue management.
+
+File: MainActivity.kt
+Section: Bottom navigation, fragment management and pending visit recovery.
+
+File: MapFragment.kt
+Section: Map integration, landmark markers and score-based marker colors.
+
+File: LandmarksFragment.kt, LandmarkAdapter.kt, LandmarkViewModel.kt
+Section: Landmark display, sorting, filtering and visit functionality.
+
+File: AddViewFragment.kt, AddViewViewModel.kt, ManageLandmarkAdapter.kt
+Section: Landmark creation, image upload, GPS retrieval, deletion and restoration.
+
+File: VisitWorker.kt, VisitWorkScheduler.kt, VisitViewModel.kt
+Section: Background visit processing, job polling, offline synchronization and retry handling.
+
+File: ActivityFragment.kt, ActivityAdapter.kt
+Section: Visit history display and RecyclerView implementation.
+
+File: XML layout files
+Section: User interface design and layout implementation.
+
+File: .gitignore, README.txt, Ai_usage.txt
+Section: Repository configuration and project documentation.
+
+------------------------------------------------------------
+5. DECLARATION
+------------------------------------------------------------
+
+I declare that:
+
+- This disclosure is complete and accurate.
+- I have reviewed the AI-assisted code in my submission.
+- I understand the code and can explain and modify it if asked.
+- I take full responsibility for my submission.
+
+============================================================
