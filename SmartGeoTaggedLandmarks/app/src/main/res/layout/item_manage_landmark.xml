@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="12dp"
+    android:orientation="horizontal"
+    android:gravity="center_vertical"
+    android:padding="12dp"
+    android:background="?attr/colorSurface">
+
+    <!-- Landmark image -->
+    <ImageView
+        android:id="@+id/manage_landmark_image"
+        android:layout_width="100dp"
+        android:layout_height="130dp"
+        android:scaleType="centerCrop"
+        android:contentDescription="Landmark image"
+        android:src="@android:drawable/ic_menu_gallery" />
+
+    <!-- Landmark information -->
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:layout_marginStart="16dp"
+        android:orientation="vertical">
+
+        <!-- Landmark title -->
+        <TextView
+            android:id="@+id/manage_landmark_title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            tools:text="Ahsan Manzil" />
+
+        <!-- Landmark score -->
+        <TextView
+            android:id="@+id/manage_landmark_score"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:textSize="15sp"
+            tools:text="Score: 27.80" />
+
+        <!-- Landmark status -->
+        <TextView
+            android:id="@+id/manage_landmark_status"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            tools:text="Active"
+            tools:textColor="#388E3C" />
+
+        <!-- Deletion date and time -->
+        <TextView
+            android:id="@+id/manage_landmark_deleted_time"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:textSize="13sp"
+            android:visibility="gone"
+            tools:text="Deleted: 04 Dec 2026"
+            tools:visibility="visible" />
+
+        <!-- Delete landmark button -->
+        <Button
+            android:id="@+id/btn_delete_landmark"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:backgroundTint="#B3261E"
+            android:textColor="#FFFFFF"
+            android:text="Delete Landmark"
+            android:textAllCaps="false" />
+
+        <!-- Restore landmark button -->
+        <Button
+            android:id="@+id/btn_restore_landmark"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:backgroundTint="#388E3C"
+            android:textColor="#FFFFFF"
+            android:text="Restore Landmark"
+            android:textAllCaps="false"
+            android:visibility="gone" />
+
+    </LinearLayout>
+
+</LinearLayout>

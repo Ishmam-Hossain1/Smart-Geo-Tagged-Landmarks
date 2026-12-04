@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- Screen heading -->
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Activity"
+        android:textSize="26sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="View your landmark visit history"
+        android:textSize="14sp" />
+
+    <!-- Visit history heading -->
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:text="Recent Visits"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <!-- Visit count -->
+
+    <TextView
+        android:id="@+id/text_activity_count"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:layout_marginBottom="12dp"
+        android:text="0 visits found"
+        android:textSize="14sp" />
+
+    <!-- Empty history message -->
+
+    <TextView
+        android:id="@+id/text_activity_empty"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:padding="24dp"
+        android:text="No visits found"
+        android:textSize="15sp"
+        android:visibility="gone" />
+
+    <!-- Visit history list -->
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recycler_activity"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:clipToPadding="false"
+        android:paddingBottom="8dp"
+        tools:listitem="@layout/item_visit" />
+
+</LinearLayout>

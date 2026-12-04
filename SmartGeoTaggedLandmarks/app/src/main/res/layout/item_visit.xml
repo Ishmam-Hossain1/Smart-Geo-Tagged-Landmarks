@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="12dp">
+
+    <!-- Landmark name -->
+
+    <TextView
+        android:id="@+id/visit_landmark_name"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        tools:text="Ahsan Manzil" />
+
+    <!-- Visit date and time -->
+
+    <TextView
+        android:id="@+id/visit_time"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:textSize="14sp"
+        tools:text="Visit Time: 04 Dec 2026, 4:30 PM" />
+
+    <!-- Server-calculated distance -->
+
+    <TextView
+        android:id="@+id/visit_distance"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:textSize="15sp"
+        tools:text="Distance: 2534.65 metres" />
+
+    <!-- Separator between visit records -->
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginTop="12dp"
+        android:background="?android:attr/listDivider" />
+
+</LinearLayout>

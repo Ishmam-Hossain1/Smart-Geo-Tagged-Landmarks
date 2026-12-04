@@ -1,0 +1,25 @@
+# Gradle and Kotlin generated files
+.gradle/
+.kotlin/
+**/build/
+
+# Android Studio configuration
+.idea/
+*.iml
+
+# Local configuration and API key
+local.properties
+
+# Generated files
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Log files
+*.log
